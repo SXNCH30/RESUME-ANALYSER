@@ -1,0 +1,31 @@
+python
+java
+c
+c++
+machine learning
+deep learning
+data analysis
+data science
+nlp
+artificial intelligence
+sql
+mysql
+mongodb
+html
+css
+javascript
+react
+node
+django
+flask
+streamlit
+opencv
+tensorflow
+pytorch
+git
+github
+linux
+cloud
+aws
+azure
+communication
